@@ -235,7 +235,8 @@ package com.example.runtimepermissiondemo;
 ```
 
 ## OUTPUT
-<img width="1913" height="1078" alt="Screenshot 2026-12-08 094236" src="https://github.com/user-attachments/assets/9c39f57d-d5cb-4e79-9d89-77ef0d6eaa33" />
+
+<img width="1916" height="1078" alt="Screenshot 2026-12-08 104023" src="https://github.com/user-attachments/assets/247bbe77-786b-4fe9-8309-d965f0fd9f2a" />
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-08 094420" src="https://github.com/user-attachments/assets/cd57dc86-7c4a-4e61-8273-d73b2666e15c" />
 
